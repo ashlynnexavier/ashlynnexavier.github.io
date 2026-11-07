@@ -1,4 +1,4 @@
-# [ashlynnexavier.github.io](https://ashlynnexavier.github.io)
+# ![Pixel art of a cat](images/favicon.png) [ashlynnexavier.github.io](https://ashlynnexavier.github.io)
 ## To-Do
 ### Next Steps
 - [ ] Update summary, experience, and projects descriptions
@@ -22,4 +22,6 @@ within them (and even then, only when flipped)
 - [ ] Add skills list and filters for projects cards
 - [ ] Add Callie mascot illustrations to section headings
 - [ ] Add publications and "side quests" sections
-- [X] Update favicon Callie to match site color scheme\
+- [X] Update favicon Callie to match site color scheme
+- [ ] Fix background so that overflow on bottom is same color
+- [ ] Icons on bottom disappear when moused over (color)

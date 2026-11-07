@@ -893,7 +893,7 @@ nav {
 .footer-container {
     display: flex;
     flex-direction: column;
-    background-color: var(--primary-color);
+    background-color: var(--bg-color);
     font-size: 18px;
     color: var(--text-color);
     text-align: center;
@@ -940,7 +940,7 @@ nav {
 }
 
 footer a:hover {
-    color: var(--bg-color); 
+    color: var(--primary-color); 
 }
 
 
